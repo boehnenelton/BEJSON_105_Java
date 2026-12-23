@@ -1,0 +1,4 @@
+# libraries_105_java_core V1.0.1-PKG101 — status
+Ported: BejsonCore 3.6.0, BejsonValidator, SfCore/SfValidator 1.0.0, MfdbCore 3.1.0, MfdbValidator 2.4.1, MfdbArchive, BejsonChunking 1.9.1, Mfdb140Archive, BejsonSchema 2.4.0, BejsonEnv, BejsonPathGuard 1.4.0, SecureZip, LegacyCore, LegacyValidator, ResilientPidLock.
+Verified vs PKG165 oracle (dev/parity/run_parity.sh <Lib_PY/Core>): HardeningTests 23, ParityJson 152, ParityA 301, ParityF 8000, ParitySf 84, ParityCore105Ops 3000, ParityLegacy 700, ParityMfdb 300 (800 stress), ParityE 110, ParityG 3500, ParityChunk 110; MFDB 1.40 and Chunked-105a/mfdb140 cross-language smokes.
+Open: federation helpers (push_config / poll_dropzone / distill_logs) have no differential driver. Out of scope: md_to_html, provider, static_backend, state_management, list_validator, 104db_parser, cli/.

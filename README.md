@@ -1,5 +1,7 @@
 # libraries_105_java_core (bejson-core-java-105)
 
+![BEJSON 105 Java Core Banner](images/banner_420.png)
+
 Pure-Java (Java 8 language level, zero third-party dependencies) port of the BEJSON / MFDB **Core family**,
 behaviourally matched against the frozen `libraries_105/Lib_PY/Core` (PKG165, Core 3.6.0, MFDB 1.40) reference. Android-safe: no `android.*`
 imports, no `javax.*`, no `java.awt`, logging through `java.util.logging`.

@@ -1,0 +1,55 @@
+<!--
+Name: banner_420.svg (BEJSON 105 Java Core)
+Description: Tri-Color repository banner SVG featuring the BEJSON 105a floating-cap cube anchor
+Version: 100
+Date Created: 2026-12-23
+Author Credit: Elton Boehnen · boehnenelton2024@gmail.com · boehnenelton2024.pages.dev · github.com/boehnenelton
+RELATIONAL_ID: 6e1c4b2a-9a38-4f52-8d11-7c2049e8a105
+Domains: [global, graphics, branding, document]
+-->
+<svg width="840" height="360" viewBox="0 0 840 360" xmlns="http://www.w3.org/2000/svg">
+  <rect width="840" height="360" fill="#000000" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2" />
+  <rect x="0" y="0" width="840" height="6" fill="#DE2626" />
+  <rect x="0" y="354" width="840" height="6" fill="#DE2626" />
+
+  <!-- Top Pill Badges -->
+  <g transform="translate(56, 48)">
+    <rect width="108" height="26" fill="#DE2626" fill-opacity="0.16" stroke="#DE2626" stroke-width="1.5" />
+    <text x="54" y="17" fill="#DE2626" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.2" text-anchor="middle">JAVA 105</text>
+  </g>
+  <g transform="translate(176, 48)">
+    <rect width="112" height="26" fill="#000000" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5" />
+    <text x="56" y="17" fill="#FFFFFF" fill-opacity="0.88" font-family="monospace" font-size="11" font-weight="600" text-anchor="middle">V1.0.2 PKG102</text>
+  </g>
+
+  <!-- Title & Divider -->
+  <text x="56" y="132" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.5">BEJSON 105 Java Core</text>
+  <line x1="56" y1="156" x2="260" y2="156" stroke="#DE2626" stroke-width="3" />
+
+  <!-- Subtitle -->
+  <text x="56" y="196" fill="#FFFFFF" fill-opacity="0.90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="600">Pure-Java · Zero Dependencies · Android API 26+</text>
+  <text x="56" y="224" fill="#FFFFFF" fill-opacity="0.65" font-family="monospace" font-size="13">105 / 105a / 105SF · MFDB 1.40 · Legacy 104db</text>
+  <text x="56" y="248" fill="#FFFFFF" fill-opacity="0.50" font-family="monospace" font-size="12">com.boehnenelton.bejson.core105</text>
+
+  <!-- Cube Taxonomy Anchor: 105a Floating-Cap Integrity Cube -->
+  <g transform="translate(592, 68)">
+    <line x1="100" y1="12" x2="100" y2="196" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4,4" />
+    <line x1="12" y1="104" x2="188" y2="104" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4,4" />
+    <!-- Floating Cap -->
+    <polygon points="100,24 152,54 100,84 48,54" fill="#DE2626" fill-opacity="0.28" stroke="#DE2626" stroke-width="2.5" />
+    <polygon points="100,40 124,54 100,68 76,54" fill="#000000" stroke="#DE2626" stroke-width="1.5" />
+    <!-- Left Face -->
+    <polygon points="100,102 48,72 48,132 100,162" fill="#000000" stroke="#FFFFFF" stroke-width="2" />
+    <!-- Right Face -->
+    <polygon points="100,102 152,72 152,132 100,162" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-width="2" />
+    <!-- Integrity Core Node & Vertical Connectors -->
+    <line x1="100" y1="84" x2="100" y2="102" stroke="#DE2626" stroke-width="2" />
+    <circle cx="100" cy="132" r="5" fill="#DE2626" />
+    <circle cx="100" cy="54" r="3" fill="#FFFFFF" />
+  </g>
+
+  <!-- Footer Strip -->
+  <line x1="56" y1="296" x2="784" y2="296" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+  <text x="56" y="324" fill="#FFFFFF" fill-opacity="0.65" font-family="monospace" font-size="12">LICENSE: POLYFORM-NONCOMMERCIAL-1.0.0</text>
+  <text x="784" y="324" fill="#DE2626" font-family="monospace" font-size="12" font-weight="700" text-anchor="end">ELTON BOEHNEN · 420P</text>
+</svg>
